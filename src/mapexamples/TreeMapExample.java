@@ -6,7 +6,7 @@ import java.util.Map;
 public class TreeMapExample {
     public static void main(String[] args) {
         Map<Integer,String> map1 = new HashMap<>();
-
+// add lines
         map1.put(105,"Grapes");
         map1.put(107,"Guava");
         map1.put(103,"Apple");
@@ -20,7 +20,6 @@ public class TreeMapExample {
         map1.put(110,"Pineapple"); // pineapple overrides apple
 
         System.out.println("map1 is : "+map1);
-
         map1.remove(111);
         System.out.println("map1 after removing 111 key :"+map1);
 
